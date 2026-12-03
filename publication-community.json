@@ -2,7 +2,7 @@
   "name": "helpenx-shared-contracts",
   "version": "0.1.0",
   "view": "community",
-  "commit": "a7642db957e67ac730d522c107f514a9a1367ff0",
+  "commit": "02291c3f527d9ede771d718d2367b0034d3829c0",
   "profiles": [
     "neoflow",
     "neotask",
