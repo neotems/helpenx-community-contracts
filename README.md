@@ -6,10 +6,10 @@ HelpenX Shared Contracts 面向开源组件的 JSON Schema 发布视图，采用
 
 | 项 | 值 |
 | :--- | :--- |
-| 契约版本 | `0.1.0` |
+| 契约版本 | `0.2.0` |
 | 社区 Profile | `neoflow`、`neotask`、`penshot` |
-| Schema 数量 | 97 |
-| 权威源提交 | `336e14132141a485229ff00df63189d45ac044bb` |
+| Schema 数量 | 100 |
+| 权威源提交 | `58e052b62d7f03b0a08c4ad3e8f95cceb6c80bef` |
 
 ## 目录结构
 

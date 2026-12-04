@@ -1,7 +1,7 @@
 {
   "profile": "neotask",
   "consumer": "NeoTask execution runtime",
-  "contract_version": "0.1.0",
+  "contract_version": "0.2.0",
   "description": "执行运行时：注册运行时与 Worker、上报心跳、接收执行授权、续租、执行任务并回传状态、结果、事件与检查点。",
   "schemas": [
     "schemas/common/actor-reference.schema.json",
@@ -21,6 +21,8 @@
     "schemas/execution/execution-progress.schema.json",
     "schemas/execution/execution-request.schema.json",
     "schemas/execution/execution-result.schema.json",
+    "schemas/execution/execution-sandbox-attestation.schema.json",
+    "schemas/execution/execution-sandbox-policy.schema.json",
     "schemas/execution/execution.schema.json",
     "schemas/assignment/assignment.schema.json",
     "schemas/assignment/assignment-acknowledgement.schema.json",
@@ -34,6 +36,7 @@
     "schemas/capability/capability-definition.schema.json",
     "schemas/capability/capability-requirement.schema.json",
     "schemas/capability/runtime-registration.schema.json",
+    "schemas/capability/sandbox-support.schema.json",
     "schemas/control/control-acknowledgement.schema.json",
     "schemas/control/control-request.schema.json",
     "schemas/control/control-result.schema.json",

@@ -1,14 +1,14 @@
 {
   "name": "helpenx-shared-contracts",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "view": "community",
-  "commit": "336e14132141a485229ff00df63189d45ac044bb",
+  "commit": "58e052b62d7f03b0a08c4ad3e8f95cceb6c80bef",
   "profiles": [
     "neoflow",
     "neotask",
     "penshot"
   ],
-  "schema_count": 97,
+  "schema_count": 100,
   "schemas": [
     {
       "path": "schemas/agent/agent-definition.schema.json",
@@ -60,7 +60,7 @@
     },
     {
       "path": "schemas/assignment/assignment.schema.json",
-      "sha256": "480172ccf6201a71e65fcc407b98051ac091d74cc5ea85f3900063726bf73b48"
+      "sha256": "6253d0aab11884d1f757c958d8febb40f8353c606acef76c3ce150422c031c6a"
     },
     {
       "path": "schemas/assignment/lease-renewal.schema.json",
@@ -84,7 +84,11 @@
     },
     {
       "path": "schemas/capability/runtime-registration.schema.json",
-      "sha256": "0d08e4f6b41683c3504a5cc3224792a993ecd43aedc8789bc795987041121475"
+      "sha256": "ba987bb6842c47eac6f2d34f21dc6b1af8971a004ad16df6adec19a408a0d7a1"
+    },
+    {
+      "path": "schemas/capability/sandbox-support.schema.json",
+      "sha256": "fc7b0f47816ed5222e0dfce301e032a703c5e670b05db74790b45b71bafc046c"
     },
     {
       "path": "schemas/common/actor-reference.schema.json",
@@ -188,7 +192,15 @@
     },
     {
       "path": "schemas/execution/execution-result.schema.json",
-      "sha256": "46e7e69d0c650c3fd5025c1e8055904db9514c413548555ee2070ad938150871"
+      "sha256": "d1841af14690e8b7c0d21ef4ec63d2b27c47a0e543f977084422b8eeb206c119"
+    },
+    {
+      "path": "schemas/execution/execution-sandbox-attestation.schema.json",
+      "sha256": "c3cdc8fa7cac00e6bcab2499620fff4c5ceafa043a7b89fe746e084efa2b81bb"
+    },
+    {
+      "path": "schemas/execution/execution-sandbox-policy.schema.json",
+      "sha256": "51e429fcf208393948f39ac1ead253f8520d65c09b030f34d83c7693b97e8f19"
     },
     {
       "path": "schemas/execution/execution.schema.json",
@@ -348,7 +360,7 @@
     },
     {
       "path": "schemas/task/task-rejection.schema.json",
-      "sha256": "114fcf3800e4142518e49310151af2fd29932809727a710e74d7f0b03728f5c1"
+      "sha256": "a63f9dfd024bb1cf01b2662632ac68091999e9d98a87293e5e41a5277f2707e6"
     },
     {
       "path": "schemas/task/task-state.schema.json",
@@ -356,7 +368,7 @@
     },
     {
       "path": "schemas/task/task.schema.json",
-      "sha256": "931203e866d2569b516e1333da97e5abce8b3e1fb5c8e25fb3533aff5efe690f"
+      "sha256": "8fa86d2eca4d86c8a5122d82dbac813834f1d71601f5c3c4fb5c433593614caf"
     },
     {
       "path": "schemas/workflow/workflow-definition-create-request.schema.json",
@@ -384,7 +396,7 @@
     },
     {
       "path": "schemas/workflow/workflow-definition.schema.json",
-      "sha256": "640246711aebdbe1314a8c3c986c8db72b218b340fc06229894967e320162456"
+      "sha256": "df9315a486a1ccfab6563628f0e67a1229f25002919306c402815433c815fdfd"
     },
     {
       "path": "schemas/workflow/workflow-node-reference.schema.json",

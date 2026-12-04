@@ -1,7 +1,7 @@
 {
   "profile": "neoflow",
   "consumer": "NeoFlow workflow control plane",
-  "contract_version": "0.1.0",
+  "contract_version": "0.2.0",
   "description": "工作流控制面：定义与发布工作流、调度任务、派发执行授权、处理生命周期与人工介入，并聚合事件与观测数据。",
   "schemas": [
     "schemas/common/actor-reference.schema.json",
@@ -31,6 +31,8 @@
     "schemas/execution/execution-progress.schema.json",
     "schemas/execution/execution-request.schema.json",
     "schemas/execution/execution-result.schema.json",
+    "schemas/execution/execution-sandbox-attestation.schema.json",
+    "schemas/execution/execution-sandbox-policy.schema.json",
     "schemas/execution/execution.schema.json",
     "schemas/lifecycle/lifecycle-state.schema.json",
     "schemas/lifecycle/lifecycle-transition-event.schema.json",
@@ -39,6 +41,7 @@
     "schemas/capability/capability-definition.schema.json",
     "schemas/capability/capability-requirement.schema.json",
     "schemas/capability/runtime-registration.schema.json",
+    "schemas/capability/sandbox-support.schema.json",
     "schemas/heartbeat/heartbeat-acknowledgement.schema.json",
     "schemas/heartbeat/heartbeat.schema.json",
     "schemas/heartbeat/worker-heartbeat.schema.json",
