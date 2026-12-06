@@ -1,7 +1,7 @@
 {
   "profile": "neotask",
   "consumer": "NeoTask execution runtime",
-  "contract_version": "0.2.0",
+  "contract_version": "0.3.0",
   "description": "执行运行时：注册运行时与 Worker、上报心跳、接收执行授权、续租、执行任务并回传状态、结果、事件与检查点。",
   "schemas": [
     "schemas/common/actor-reference.schema.json",
@@ -50,9 +50,13 @@
     "schemas/error/error.schema.json",
     "schemas/recovery/checkpoint.schema.json",
     "schemas/recovery/recovery-record.schema.json",
+    "schemas/recovery/checkpoint-acknowledgement.schema.json",
+    "schemas/recovery/recovery-request.schema.json",
+    "schemas/recovery/recovery-decision.schema.json",
     "schemas/resource/resource-artifact.schema.json",
     "schemas/resource/resource-metadata.schema.json",
     "schemas/resource/resource-reference.schema.json",
+    "schemas/resource/artifact-announcement.schema.json",
     "schemas/lifecycle/lifecycle-state.schema.json",
     "schemas/lifecycle/lifecycle-transition-event.schema.json",
     "schemas/lifecycle/lifecycle-transition.schema.json",

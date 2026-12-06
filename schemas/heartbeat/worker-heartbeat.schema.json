@@ -61,6 +61,21 @@
       "type": "object",
       "description": "可选的运行时健康观测。",
       "additionalProperties": true
+    },
+    "worker_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "description": "执行实现版本；控制面用于兼容矩阵与在途运行固定。"
+    },
+    "task_type_versions": {
+      "type": "object",
+      "description": "taskType 到实现版本的映射；缺省表示未声明。",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 128
+      }
     }
   },
   "required": [

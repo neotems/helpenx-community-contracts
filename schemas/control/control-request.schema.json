@@ -29,7 +29,8 @@
         "RESUME",
         "RETRY",
         "DRAIN",
-        "STOP"
+        "STOP",
+        "SIGNAL"
       ]
     },
     "target": {
@@ -90,6 +91,38 @@
     "parameters": {
       "type": "object"
     },
+    "assignment_id": {
+      "$ref": "../common/identifier.schema.json",
+      "description": "执行类控制命令必须携带的目标授权；用于屏蔽旧授权指令。"
+    },
+    "fencing_token": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "执行类控制命令必须携带的目标授权代际；与 assignment_id 联合校验。"
+    },
+    "apply_deadline_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "超过该时间后控制命令不得再作用于执行面。"
+    },
+    "signal": {
+      "type": "object",
+      "description": "SIGNAL 命令的负载，用于唤醒等待中的人工/外部事件。",
+      "additionalProperties": false,
+      "required": [
+        "signal_name"
+      ],
+      "properties": {
+        "signal_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "payload": {
+          "type": "object"
+        }
+      }
+    },
     "requested_at": {
       "type": "string",
       "format": "date-time"
@@ -102,5 +135,49 @@
     "trace_context": {
       "$ref": "../common/correlation-context.schema.json"
     }
-  }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "target": {
+            "properties": {
+              "subject_type": {
+                "const": "EXECUTION"
+              }
+            },
+            "required": [
+              "subject_type"
+            ]
+          }
+        },
+        "required": [
+          "target"
+        ]
+      },
+      "then": {
+        "required": [
+          "assignment_id",
+          "fencing_token"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "command_type": {
+            "const": "SIGNAL"
+          }
+        },
+        "required": [
+          "command_type"
+        ]
+      },
+      "then": {
+        "required": [
+          "signal"
+        ]
+      }
+    }
+  ]
 }

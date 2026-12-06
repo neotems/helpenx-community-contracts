@@ -1,14 +1,14 @@
 {
   "name": "helpenx-shared-contracts",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "view": "community",
-  "commit": "58e052b62d7f03b0a08c4ad3e8f95cceb6c80bef",
+  "commit": "de98e16111130542cbbe7632c23b21d832e9022c",
   "profiles": [
     "neoflow",
     "neotask",
     "penshot"
   ],
-  "schema_count": 100,
+  "schema_count": 104,
   "schemas": [
     {
       "path": "schemas/agent/agent-definition.schema.json",
@@ -116,7 +116,7 @@
     },
     {
       "path": "schemas/control/control-request.schema.json",
-      "sha256": "264c4ffb96b57845b0bb8f58b7c40a024eed8268b3ea92a31e95c97c6559dd6b"
+      "sha256": "1cc02c52cd83e86756ea12fd510b55a2437aada26d3a7a7148f155ed4a556a00"
     },
     {
       "path": "schemas/control/control-result.schema.json",
@@ -192,7 +192,7 @@
     },
     {
       "path": "schemas/execution/execution-result.schema.json",
-      "sha256": "d1841af14690e8b7c0d21ef4ec63d2b27c47a0e543f977084422b8eeb206c119"
+      "sha256": "ffd972bd66cfa160ef477fcab0ad79b847b7ea8ad97478665954b631dbf5ad8a"
     },
     {
       "path": "schemas/execution/execution-sandbox-attestation.schema.json",
@@ -216,7 +216,7 @@
     },
     {
       "path": "schemas/heartbeat/worker-heartbeat.schema.json",
-      "sha256": "dcb7a0f175b93b1f742fcf8bd513622a2b3d13ed0097d9f0246310ce1321459a"
+      "sha256": "65a9ac67420950a3dd4300024936be8b205326361f0e557eb3bb89e8505f78e0"
     },
     {
       "path": "schemas/human/human-interaction-submission.schema.json",
@@ -299,12 +299,28 @@
       "sha256": "84e9442946de7000612b51135e2cf0bd9d66755a016cefd1285773cdd3ec3c5c"
     },
     {
+      "path": "schemas/recovery/checkpoint-acknowledgement.schema.json",
+      "sha256": "20f2f6d04bd1c1097410a4f22f07ff888fd2d1d6e9aed4cbc1b49d2d841938ed"
+    },
+    {
       "path": "schemas/recovery/checkpoint.schema.json",
       "sha256": "926637c485be8cdd58a351068a12dad5ef7b547fbe7d9e9e0d0e0ae1ceede695"
     },
     {
+      "path": "schemas/recovery/recovery-decision.schema.json",
+      "sha256": "ce98cf1109c50b4b7d86809c74d0870d89b14d67ec8ef5aa76027c455521d8f9"
+    },
+    {
       "path": "schemas/recovery/recovery-record.schema.json",
       "sha256": "256b635a633518c11e9cbbc4c511916643b055f1d9279b2cf8b2fe57f157df5d"
+    },
+    {
+      "path": "schemas/recovery/recovery-request.schema.json",
+      "sha256": "d014c80fbee5362fb0c232d28d18e012f862eab0954bd7e61e108321f6feb036"
+    },
+    {
+      "path": "schemas/resource/artifact-announcement.schema.json",
+      "sha256": "5442ac96f5de4de1a33faf44777d2e6abda00d0be4a880b4d146b5c91bad5873"
     },
     {
       "path": "schemas/resource/resource-artifact.schema.json",
@@ -368,7 +384,7 @@
     },
     {
       "path": "schemas/task/task.schema.json",
-      "sha256": "8fa86d2eca4d86c8a5122d82dbac813834f1d71601f5c3c4fb5c433593614caf"
+      "sha256": "d60c93f6b38efd438e6851345415909982fa40ad4cef4b291fb702bcb5c2500f"
     },
     {
       "path": "schemas/workflow/workflow-definition-create-request.schema.json",

@@ -49,36 +49,9 @@
     },
     "artifacts": {
       "type": "array",
-      "description": "输出产物引用。资源契约后续将标准化该结构。",
+      "description": "输出产物引用；统一使用 resource-artifact 结构，不内联 URI 或凭据。",
       "items": {
-        "type": "object",
-        "properties": {
-          "resource_id": {
-            "$ref": "../common/identifier.schema.json"
-          },
-          "resource_type": {
-            "type": "string",
-            "minLength": 1,
-            "maxLength": 128
-          },
-          "uri": {
-            "type": "string",
-            "format": "uri"
-          },
-          "mime_type": {
-            "type": "string",
-            "maxLength": 128
-          },
-          "size_bytes": {
-            "type": "integer",
-            "minimum": 0
-          }
-        },
-        "required": [
-          "resource_id",
-          "resource_type"
-        ],
-        "additionalProperties": false
+        "$ref": "../resource/resource-artifact.schema.json"
       }
     },
     "sandbox_attestation": {

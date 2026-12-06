@@ -1,7 +1,7 @@
 {
   "profile": "penshot",
   "consumer": "PenShot video agent",
-  "contract_version": "0.2.0",
+  "contract_version": "0.3.0",
   "description": "视频生成 Agent：声明能力与运行时、消费执行授权与任务、产出视频领域数据、回传进度、结果、事件与检查点。",
   "schemas": [
     "schemas/common/actor-reference.schema.json",
@@ -55,6 +55,7 @@
     "schemas/resource/resource-artifact.schema.json",
     "schemas/resource/resource-metadata.schema.json",
     "schemas/resource/resource-reference.schema.json",
+    "schemas/resource/artifact-announcement.schema.json",
     "schemas/recovery/checkpoint.schema.json",
     "schemas/recovery/recovery-record.schema.json",
     "schemas/production/script.schema.json",

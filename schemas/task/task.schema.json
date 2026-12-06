@@ -27,6 +27,20 @@
     "node_id": {
       "$ref": "../common/identifier.schema.json"
     },
+    "workflow_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20,
+      "pattern": "^[1-9][0-9]*$",
+      "description": "冻结的工作流定义版本；执行面不得按最新版本解释任务。"
+    },
+    "node_definition_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 20,
+      "pattern": "^[1-9][0-9]*$",
+      "description": "节点定义版本；与 workflow_version 一起固定执行语义。"
+    },
     "task_input": {
       "type": "object",
       "description": "任务专属输入载荷。其结构由任务类型定义。",

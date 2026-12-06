@@ -1,7 +1,7 @@
 {
   "profile": "neoflow",
   "consumer": "NeoFlow workflow control plane",
-  "contract_version": "0.2.0",
+  "contract_version": "0.3.0",
   "description": "工作流控制面：定义与发布工作流、调度任务、派发执行授权、处理生命周期与人工介入，并聚合事件与观测数据。",
   "schemas": [
     "schemas/common/actor-reference.schema.json",
@@ -64,8 +64,12 @@
     "schemas/resource/resource-artifact.schema.json",
     "schemas/resource/resource-metadata.schema.json",
     "schemas/resource/resource-reference.schema.json",
+    "schemas/resource/artifact-announcement.schema.json",
     "schemas/recovery/checkpoint.schema.json",
     "schemas/recovery/recovery-record.schema.json",
+    "schemas/recovery/checkpoint-acknowledgement.schema.json",
+    "schemas/recovery/recovery-request.schema.json",
+    "schemas/recovery/recovery-decision.schema.json",
     "schemas/human/human-interaction.schema.json",
     "schemas/human/human-interaction-submission.schema.json",
     "schemas/schedule/task-schedule.schema.json",
