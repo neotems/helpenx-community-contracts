@@ -40,7 +40,8 @@
             "type": "string",
             "minLength": 1,
             "maxLength": 128,
-            "description": "逻辑任务类型，不是运行时实现类。"
+            "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$",
+            "description": "逻辑任务类型，采用与 Task.task_type 相同的点号命名，不是运行时实现类。"
           },
           "agent": {
             "type": "string",

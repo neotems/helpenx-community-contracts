@@ -56,6 +56,16 @@
       "type": "integer",
       "minimum": 1
     },
+    "replay_safety": {
+      "type": "string",
+      "enum": [
+        "SAFE",
+        "CONDITIONAL",
+        "UNSAFE",
+        "UNKNOWN"
+      ],
+      "description": "决策时评估的 ReplaySafety；缺省按 UNKNOWN 处理。"
+    },
     "new_fencing_token": {
       "type": "integer",
       "minimum": 1

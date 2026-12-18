@@ -42,6 +42,16 @@
         "$ref": "capability-definition.schema.json"
       }
     },
+    "replay_safety": {
+      "type": "string",
+      "enum": [
+        "SAFE",
+        "CONDITIONAL",
+        "UNSAFE",
+        "UNKNOWN"
+      ],
+      "description": "该 Agent 实例的检查点恢复安全级别；缺省按 UNKNOWN 处理，不得自动重放。"
+    },
     "reported_at": {
       "type": "string",
       "format": "date-time"

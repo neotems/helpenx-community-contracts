@@ -16,7 +16,17 @@
     "task_type": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 128
+      "maxLength": 128,
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$",
+      "description": "任务类型。采用 `<域>.<能力>` 两段式或保留的单段点号命名，与 capability_type 共享词表。"
+    },
+    "task_origin": {
+      "type": "string",
+      "enum": [
+        "NEOFLOW",
+        "EMBEDDED"
+      ],
+      "description": "任务来源模式。NEOFLOW 表示由 NeoFlow 调度下发；EMBEDDED 表示由 NeoTask 底座在内嵌或独立模式下接收，缺失的平台元数据由底座合成。缺省按 NEOFLOW 处理。"
     },
     "workflow_id": {
       "$ref": "../common/identifier.schema.json"
@@ -84,6 +94,10 @@
     "timeout_ms": {
       "type": "integer",
       "minimum": 1
+    },
+    "recovery_context": {
+      "$ref": "../recovery/checkpoint-recovery-context.schema.json",
+      "description": "控制面重排检查点任务时携带的最近检查点引用；首次执行缺省。"
     },
     "dispatch_id": {
       "$ref": "../common/identifier.schema.json"

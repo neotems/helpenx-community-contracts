@@ -27,7 +27,9 @@
     "event_type": {
       "type": "string",
       "minLength": 1,
-      "maxLength": 256
+      "maxLength": 256,
+      "pattern": "^(task|execution|step|stage|warning|lifecycle|worker|control)\\.[a-z0-9_]+(\\.[a-z0-9_]+)*$",
+      "description": "事件类型，采用 `<domain>.<fact>` 点号分层命名。"
     },
     "event_version": {
       "type": "string",

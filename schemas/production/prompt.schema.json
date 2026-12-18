@@ -27,7 +27,13 @@
     },
     "prompt_type": {
       "type": "string",
-      "maxLength": 64
+      "enum": [
+        "video",
+        "image",
+        "audio",
+        "text"
+      ],
+      "description": "提示词模态，与 target_type 区分。"
     },
     "language": {
       "type": "string",

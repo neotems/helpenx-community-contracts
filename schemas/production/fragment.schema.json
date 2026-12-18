@@ -46,17 +46,18 @@
     "start_time": {
       "type": "string",
       "format": "date-time",
-      "description": "片段起点的 ISO 8601 UTC 时间表达；与 start_seconds 描述同一时刻，使用 FilmPlan.timeline_origin 加偏移换算。"
+      "description": "片段起点的 ISO 8601 UTC 时间，与 start_seconds 描述同一时刻。"
     },
     "start_seconds": {
       "type": "number",
       "minimum": 0,
-      "description": "相对于 FilmPlan 时间轴原点的数值秒偏移，与 start_time 语义相同；兼容只消费数值时间或只消费 date-time 的调用方。"
+      "description": "相对于 FilmPlan 时间轴原点的数值秒偏移，与 start_time 语义相同。"
     },
     "duration_seconds": {
       "type": "number",
       "exclusiveMinimum": 0,
-      "description": "片段持续秒数，必须大于 0；实际上限由 model_route_plan 中目标模型的能力画像决定。"
+      "maximum": 5,
+      "description": "片段持续秒数，必须大于 0 且不超过 5 秒；更严格的上限由模型能力画像约束。"
     },
     "description": {
       "type": "string",

@@ -1,18 +1,18 @@
 {
   "name": "helpenx-shared-contracts",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "view": "community",
-  "commit": "de98e16111130542cbbe7632c23b21d832e9022c",
+  "commit": "9c7977fd911ba0b403c810bfdeea32ab8c77e69e",
   "profiles": [
     "neoflow",
     "neotask",
     "penshot"
   ],
-  "schema_count": 104,
+  "schema_count": 108,
   "schemas": [
     {
       "path": "schemas/agent/agent-definition.schema.json",
-      "sha256": "af5159f3d574247f467f874a4109c8bd4dc5552aa2343bc350acf2bd745fa611"
+      "sha256": "9f1a16294fbd6044dcd4a4b9d718b3cd90e6ce0992340dfb31f2f9f75f4eaec3"
     },
     {
       "path": "schemas/agent/agent-reference.schema.json",
@@ -20,7 +20,7 @@
     },
     {
       "path": "schemas/agent/agent-result.schema.json",
-      "sha256": "ca2b04c86c07ef7ddbf37ff4fde43724f90d17ba013bbd92506acd4e1f069698"
+      "sha256": "c87ed0e49d39b23f34f6e90d2a146227a1b80c6d3e4c795a3b461cfd679f7791"
     },
     {
       "path": "schemas/agent/penshot/collaboration-plan.schema.json",
@@ -31,12 +31,16 @@
       "sha256": "e83d44d51930ea8d9c67071f2125260f3c831adc8f945fa6a6f9b7e2f8e13513"
     },
     {
-      "path": "schemas/agent/penshot/continuity-report.schema.json",
-      "sha256": "aff5dd1501b0d6a5d20d74309ae26bdbfb7c4b101300a11917f4d6dacaf49c34"
-    },
-    {
       "path": "schemas/agent/penshot/long-script-report.schema.json",
       "sha256": "4cc2620ca9e01e1c5fb951cd3649c757d6732af1d500a57c0e40b57200a593d7"
+    },
+    {
+      "path": "schemas/agent/penshot/penshot-task-input.schema.json",
+      "sha256": "8330e1262a551bce5fd8241cea92d35feeeeb0fc2f76700557b674ce0f56f31b"
+    },
+    {
+      "path": "schemas/agent/penshot/penshot-task-output.schema.json",
+      "sha256": "4e9a2cffcb3dcc598d395b0401b63247054b7547b9582552603986b1ea14fd82"
     },
     {
       "path": "schemas/agent/penshot/quality-report.schema.json",
@@ -48,7 +52,7 @@
     },
     {
       "path": "schemas/agent/penshot/worker-task.schema.json",
-      "sha256": "e558c885044575a6239552ca22e51a9bed3d9fa373fa6af6be68cff8ce120b35"
+      "sha256": "a41bc8671e4a4b21c10ee71e892622ac9d0c585a3f6a7609ac248c14bc0fef9c"
     },
     {
       "path": "schemas/assignment/assignment-acknowledgement.schema.json",
@@ -72,7 +76,7 @@
     },
     {
       "path": "schemas/capability/capability-advertisement.schema.json",
-      "sha256": "92a29e7bd0c38ca18ec96a44436e915756e09008023cb768e7b9337cc1c6b632"
+      "sha256": "7de053ec6dfa6b52eb444304657bc266bd81063f97dab1577c771de54fc52d50"
     },
     {
       "path": "schemas/capability/capability-definition.schema.json",
@@ -140,7 +144,7 @@
     },
     {
       "path": "schemas/engine/engine-task-request.schema.json",
-      "sha256": "e1563cb8be7144770b3ada0dbcf92418305ea8a5a7244c85b5245dfedcf5c252"
+      "sha256": "3944aa6da2ab80bcc956f7ed19f72c521dbbbd1b24ca75986dcd5b7c39e27aaf"
     },
     {
       "path": "schemas/error/error-classification.schema.json",
@@ -172,7 +176,7 @@
     },
     {
       "path": "schemas/event/event.schema.json",
-      "sha256": "e685591351dd0ac0f7cad9090d80fa934d741c3eb000ae68cfe16cc235f18bb9"
+      "sha256": "4998860bd3e21a4e1f2679e2bff1ea8c2fc5d665ea95663f8e82167969fd6664"
     },
     {
       "path": "schemas/execution/execution-cancellation.schema.json",
@@ -183,12 +187,20 @@
       "sha256": "7b0f2ac0cc75cf2a5f6032eefe1c12ff5f0d5f03f992754f424543da788da967"
     },
     {
+      "path": "schemas/execution/execution-inventory-entry.schema.json",
+      "sha256": "c3dd60ee3dc7e42836cbcccfe8213b081ec2568e35fa039cd26f45a051304e8b"
+    },
+    {
+      "path": "schemas/execution/execution-inventory.schema.json",
+      "sha256": "a62378ede37b5b7da8eae2dbf52afdb57d347437a0b4324591c4ba6fe1f6ff38"
+    },
+    {
       "path": "schemas/execution/execution-progress.schema.json",
       "sha256": "5df7ddca894bae3c43c5618e96a8bb4a16b7ab1cc0c49ecf424cb1d09e4a18d3"
     },
     {
       "path": "schemas/execution/execution-request.schema.json",
-      "sha256": "731befe9b2703f131e3bfb161af21764e03cbbba2725280f5c804a635e8ea63b"
+      "sha256": "b6fd02f1acdd65ab9c682f1011f61d172cc7f3e7b90e9ee976d2c3f20e63fefb"
     },
     {
       "path": "schemas/execution/execution-result.schema.json",
@@ -272,15 +284,15 @@
     },
     {
       "path": "schemas/production/film-plan.schema.json",
-      "sha256": "150916296861c4dff870d14593fd49fb64f7f7457974cb3084de0b7632009f47"
+      "sha256": "93a774918767700791f78cdbf17cc3d3c2afde28ce942293201ae2586048eca5"
     },
     {
       "path": "schemas/production/fragment.schema.json",
-      "sha256": "de02e11a7af674b31f4adcdb3573edf130b1266f1f3f0cc24443e19cd6aaa08f"
+      "sha256": "d43b8cbe9b96db896f876a604cfc77d6da91bd20be2cbd4a2c3b3c9ac92d81bc"
     },
     {
       "path": "schemas/production/prompt.schema.json",
-      "sha256": "b37a6d8cb14247b0a94d169e688f9a3bc691c3bb0c294b368863e18a2d5dc867"
+      "sha256": "dbe1341fecf466a2461d3eff24c442a600952280973c69f40921fd5c32ef507f"
     },
     {
       "path": "schemas/production/scene.schema.json",
@@ -303,6 +315,10 @@
       "sha256": "20f2f6d04bd1c1097410a4f22f07ff888fd2d1d6e9aed4cbc1b49d2d841938ed"
     },
     {
+      "path": "schemas/recovery/checkpoint-recovery-context.schema.json",
+      "sha256": "d25d220c4ca354c91813773cd57e7436dfeb3e93eca7dbac6ac2ca7a598fcb8c"
+    },
+    {
       "path": "schemas/recovery/checkpoint.schema.json",
       "sha256": "926637c485be8cdd58a351068a12dad5ef7b547fbe7d9e9e0d0e0ae1ceede695"
     },
@@ -312,7 +328,7 @@
     },
     {
       "path": "schemas/recovery/recovery-record.schema.json",
-      "sha256": "256b635a633518c11e9cbbc4c511916643b055f1d9279b2cf8b2fe57f157df5d"
+      "sha256": "8c2292bb5d638bfcf0ae05a6cdfea1be2b789ca310b0a5d56c5a599fe8498b1d"
     },
     {
       "path": "schemas/recovery/recovery-request.schema.json",
@@ -344,7 +360,7 @@
     },
     {
       "path": "schemas/schedule/task-schedule.schema.json",
-      "sha256": "d5389596872c655dc27f14bed88adcb7d283971855047643f2d78875b19cdb7e"
+      "sha256": "5fef83f75724418afb0b4ce0f2d5d63ee4532f83fca6dad8634d2b8d53695737"
     },
     {
       "path": "schemas/step/step-definition.schema.json",
@@ -380,11 +396,11 @@
     },
     {
       "path": "schemas/task/task-state.schema.json",
-      "sha256": "65cfaf03246b4d251a8107d3f8def1893bc2ec8a7ede889e55c71b3001c5c9b6"
+      "sha256": "9f97a4d51393159e53e133fa60720976fdfd78e5abfae93248148c6d3a340db1"
     },
     {
       "path": "schemas/task/task.schema.json",
-      "sha256": "d60c93f6b38efd438e6851345415909982fa40ad4cef4b291fb702bcb5c2500f"
+      "sha256": "5377ec43adc82bca3e4197cdcc82b8c989877bb53303dd80211b97e200c4f858"
     },
     {
       "path": "schemas/workflow/workflow-definition-create-request.schema.json",
@@ -412,11 +428,11 @@
     },
     {
       "path": "schemas/workflow/workflow-definition.schema.json",
-      "sha256": "df9315a486a1ccfab6563628f0e67a1229f25002919306c402815433c815fdfd"
+      "sha256": "5feff8915918073d836d5108a68431ab75bec88e5f740ad22e800f6afee5fff8"
     },
     {
       "path": "schemas/workflow/workflow-node-reference.schema.json",
-      "sha256": "383979140ece7c1202e18f934f3dd67435d0b01650feb62b31a0bc89abc56732"
+      "sha256": "36c9262c823da95b5b761eda0e8d7fc946b0663771d408078795f1f9b9bed286"
     },
     {
       "path": "schemas/workflow/workflow-reference.schema.json",

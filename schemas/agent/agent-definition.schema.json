@@ -56,9 +56,10 @@
       "items": {
         "type": "string",
         "minLength": 1,
-        "maxLength": 256
+        "maxLength": 128,
+        "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$"
       },
-      "description": "智能体能够处理的任务类型标识。"
+      "description": "智能体能够处理的任务类型标识，与 Task.task_type 使用同一词表与点号命名。"
     },
     "input_contract_id": {
       "type": "string",
@@ -75,6 +76,16 @@
     "supports_streaming": {
       "type": "boolean",
       "description": "是否支持流式输出。"
+    },
+    "replay_safety": {
+      "type": "string",
+      "enum": [
+        "SAFE",
+        "CONDITIONAL",
+        "UNSAFE",
+        "UNKNOWN"
+      ],
+      "description": "检查点恢复安全级别。SAFE 允许自动重放；CONDITIONAL 需附加条件；UNSAFE 不得自动重放；缺省按 UNKNOWN 处理。"
     },
     "provider": {
       "type": "string",

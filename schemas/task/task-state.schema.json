@@ -27,6 +27,14 @@
         "SCHEDULED"
       ]
     },
+    "task_origin": {
+      "type": "string",
+      "enum": [
+        "NEOFLOW",
+        "EMBEDDED"
+      ],
+      "description": "任务来源模式。NEOFLOW 表示由 NeoFlow 调度下发；EMBEDDED 表示由 NeoTask 底座在内嵌或独立模式下接收，缺失的平台元数据由底座合成。缺省按 NEOFLOW 处理。"
+    },
     "priority": {
       "type": "integer",
       "minimum": 0,

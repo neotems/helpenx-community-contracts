@@ -15,7 +15,10 @@
     },
     "task_type": {
       "type": "string",
-      "pattern": "^[a-z][a-z0-9_.-]{0,127}$"
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$",
+      "description": "任务类型，与 Task.task_type 使用同一词表。"
     },
     "task_input": {
       "type": "object",

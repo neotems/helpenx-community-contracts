@@ -19,7 +19,8 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 128,
-      "description": "逻辑节点类型，不是运行时实现类。"
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$",
+      "description": "逻辑节点类型，采用点号命名，不是运行时实现类。"
     },
     "node_name": {
       "type": "string",

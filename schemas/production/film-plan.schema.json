@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://contracts.helpenx.com/schemas/production/film-plan.schema.json",
   "title": "影片创作计划",
-  "description": "PenShot 产出、供多个创作下游消费的版本化影片计划聚合；复用 production 基础实体，并承载风格、分析、音频、路由、连续性和溯源信息。",
+  "description": "PenShot 产出的版本化影片计划聚合，承载风格、分析、音频、路由、连续性和溯源信息。",
   "type": "object",
   "additionalProperties": false,
   "required": [

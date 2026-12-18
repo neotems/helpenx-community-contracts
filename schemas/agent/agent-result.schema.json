@@ -14,7 +14,8 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 256,
-      "description": "领域结果类型。"
+      "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)*$",
+      "description": "领域结果类型，与 task_type 使用同一词表。"
     },
     "result_data": {
       "type": "object",
