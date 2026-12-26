@@ -19,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tarfile
+import zipfile
 from pathlib import Path
 from typing import Any
 
@@ -223,6 +224,26 @@ def _check_manifest(tag: str, dest: Path) -> dict[str, Any]:
     return manifest
 
 
+def _write_archive(dest: Path, version: str) -> tuple[str, str]:
+    archive_name = f"helpenx-community-contracts-{version}.zip"
+    archive_path = dest / archive_name
+    prefix = f"helpenx-community-contracts-{version}"
+    files = sorted(
+        (path for path in dest.rglob("*") if path.is_file() and path != archive_path),
+        key=lambda path: path.relative_to(dest).as_posix(),
+    )
+    with zipfile.ZipFile(archive_path, "w") as archive:
+        for path in files:
+            relative = path.relative_to(dest).as_posix()
+            entry = zipfile.ZipInfo(f"{prefix}/{relative}", date_time=(1980, 1, 1, 0, 0, 0))
+            entry.compress_type = zipfile.ZIP_DEFLATED
+            entry.create_system = 3
+            entry.external_attr = 0o644 << 16
+            archive.writestr(entry, path.read_bytes(), compresslevel=9)
+    digest = hashlib.sha256(archive_path.read_bytes()).hexdigest()
+    return archive_name, digest
+
+
 def _render_version_page(record: dict[str, Any], base_url: str) -> str:
     version = html.escape(record["version"])
     tag = html.escape(record["tag"])
@@ -256,6 +277,7 @@ def _render_version_page(record: dict[str, Any], base_url: str) -> str:
     <div class="section-head"><h2>入口</h2><span>版本 v{version}</span></div>
     <div class="links">
       <a class="link-card" href="schemas/index.json"><strong>schemas/index.json</strong><span>本版本 Schema 清单</span></a>
+      <a class="link-card" href="{html.escape(record["archive"])}"><strong>{html.escape(record["archive"])}</strong><span>确定性契约包（含 LICENSE）</span></a>
       <a class="link-card" href="publication-community.json"><strong>publication-community.json</strong><span>发布清单与逐文件 SHA-256</span></a>
       <a class="link-card" href="SHA256SUMS"><strong>SHA256SUMS</strong><span>全部文件校验和</span></a>
       <a class="link-card" href="README.md"><strong>README.md</strong><span>发布视图说明</span></a>
@@ -289,6 +311,7 @@ def _render_root_page(records: list[dict[str, Any]], base_url: str) -> str:
         </div>
         <div class="version-actions">
           <a href="{tag}/schemas/index.json">Schema 清单</a>
+          <a href="{tag}/{html.escape(record['archive'])}">契约包</a>
           <a href="{tag}/publication-community.json">发布清单</a>
           <a href="{tag}/SHA256SUMS">SHA256SUMS</a>
         </div>
@@ -357,12 +380,15 @@ def build_site(repo: Path, output: Path, base_url: str) -> list[dict[str, Any]]:
         _extract_tag(repo, tag, dest)
         _verify_checksums(dest)
         manifest = _check_manifest(tag, dest)
+        archive_name, archive_sha256 = _write_archive(dest, version)
         record = {
             "version": version,
             "tag": tag,
             "commit": str(manifest.get("commit", "")),
             "profiles": list(manifest.get("profiles", [])),
             "schema_count": int(manifest.get("schema_count", 0)),
+            "archive": archive_name,
+            "archive_sha256": archive_sha256,
         }
         (dest / "index.html").write_text(
             _render_version_page(record, base_url), encoding="utf-8", newline="\n"
@@ -394,6 +420,8 @@ def build_site(repo: Path, output: Path, base_url: str) -> list[dict[str, Any]]:
                 "schemas_index": f"{base_url}/{record['tag']}/schemas/index.json",
                 "manifest": f"{base_url}/{record['tag']}/publication-community.json",
                 "checksums": f"{base_url}/{record['tag']}/SHA256SUMS",
+                "archive": f"{base_url}/{record['tag']}/{record['archive']}",
+                "archive_sha256": record["archive_sha256"],
                 "schema_count": record["schema_count"],
                 "profiles": record["profiles"],
                 "commit": record["commit"],
